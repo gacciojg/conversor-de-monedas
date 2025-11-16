@@ -1,26 +1,29 @@
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
+  <div class="fondo"> 
+    <AlgoNavbar />
+  <AppConvertidor />
+  </div>
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+import AlgoNavbar from './components/AlgoNavbar.vue';
+import AppConvertidor from './components/AppConvertidor';
 
 export default {
   name: 'App',
   components: {
-    HelloWorld
+    AlgoNavbar,
+    AppConvertidor
   }
 }
 </script>
 
 <style>
-#app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-align: center;
-  color: #2c3e50;
-  margin-top: 60px;
+.fondo{
+  background-image: url('./assets/fondo\ 1.jpg');
+  height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
 }
 </style>
